@@ -115,7 +115,6 @@
   const phrases = [
     'Full Stack Developer',
     'Information Technology Student',
-    'Web Systems Builder',
     'Android App Developer'
   ];
 
