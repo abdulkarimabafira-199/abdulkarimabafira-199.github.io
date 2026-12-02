@@ -89,7 +89,7 @@
   let storedTheme = null;
   try { storedTheme = localStorage.getItem('abdulkarim-theme'); } catch (e) { /* storage unavailable */ }
 
-  const isLightTheme = storedTheme !== 'dark';
+  const isLightTheme = storedTheme === 'light';
   root.classList.toggle('theme-light', isLightTheme);
   root.classList.toggle('theme-dark', !isLightTheme);
 
